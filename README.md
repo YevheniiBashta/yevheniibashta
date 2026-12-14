@@ -13,7 +13,7 @@
 
 Hi, I'm **Yevhenii**. I'm a Computer Science senior at **CUNY Brooklyn College** in [CITY]. I'm interested in **data analytics and SQL**.
 
-- 🌱 **Learning:** [e.g. advanced SQL, Flutter + Dart for mobile app development, and Power BI / Tableau]
+- 🌱 **Learning:** [e.g. advanced SQL, Flutter (Dart) for mobile app development, and Power BI / Tableau]
 - 🎯 **Next goal:** [e.g. a data analytics project on a public dataset]
 - 💼 **Open to:** [internships / new-grad roles] in [data analytics]
 - 🤝 **Happy to collaborate on:** [mobile apps, data projects, open source]
