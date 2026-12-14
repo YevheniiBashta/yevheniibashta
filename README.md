@@ -11,29 +11,36 @@
 
 ## 👋 About me
 
-Hi, I'm **Yevhenii**. I'm a Computer Science senior at **CUNY Brooklyn College** in [CITY]. I'm interested in **data analytics and SQL**.
+Hi, I'm **Yevhenii**. I'm a Computer Science senior at **CUNY Brooklyn College** in Brooklyn, NY. I'm interested in **data analytics and SQL**.
 
-- 🌱 **Learning:** [e.g. advanced SQL, Flutter (Dart) for mobile app development, and Power BI / Tableau]
-- 🎯 **Next goal:** [e.g. a data analytics project on a public dataset]
-- 💼 **Open to:** [internships / new-grad roles] in [data analytics]
-- 🤝 **Happy to collaborate on:** [mobile apps, data projects, open source]
-- 🗣️ **Languages:** [English, Ukrainian, Russian]
+- 🌱 **Learning:** PostgreSQL, Supabase and Power BI for my capstone project
+- 🎯 **Next goal:** building [Manhattan Public Space Finder](https://github.com/YevheniiBashta/manhattan-public-space-finder), a data analytics capstone on NYC's privately owned public spaces
+- 💼 **Open to:** internships and entry-level roles in data analytics
+- 🤝 **Happy to collaborate on:** mobile apps and data projects
+- 🗣️ **Languages:** English, Ukrainian, Russian
 
 <details>
 <summary><b>🎓 Education & certifications</b></summary>
 
-- **B.S. Computer Science**, CUNY Brooklyn College, expected [May_2027]
-- Relevant coursework: [Data Structures, Databases, Software Engineering]
+- **B.S. Computer Science**, CUNY Brooklyn College, expected May 2027
+- Relevant coursework: Databases, Data Structures, Software Engineering
 
 </details>
+
+## 📌 Projects
+
+- **[Manhattan Public Space Finder](https://github.com/YevheniiBashta/manhattan-public-space-finder)** (capstone, Spring 2027): a mobile-friendly web app and Power BI dashboard for finding free places to sit or eat in Manhattan's privately owned public spaces. Planning complete; development starts January 2027.
+- **Team mobile app** (course project, in development): built with Flutter and Firebase in Android Studio. The repository is private.
 
 ## 🛠️ Tech stack
 
 **Languages**
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 
 **Mobile & backend**
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 ![Google Maps](https://img.shields.io/badge/Google%20Maps-4285F4?logo=googlemaps&logoColor=white)
 
@@ -43,6 +50,7 @@ Hi, I'm **Yevhenii**. I'm a Computer Science senior at **CUNY Brooklyn College**
 
 **Tools**
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?logo=androidstudio&logoColor=white)
 
