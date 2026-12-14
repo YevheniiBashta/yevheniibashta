@@ -29,6 +29,7 @@ Hi, I'm **Yevhenii**. I'm a Computer Science senior at **CUNY Brooklyn College**
 ## 📌 Projects
 
 - **[Manhattan Public Space Finder](https://github.com/YevheniiBashta/manhattan-public-space-finder)** (capstone, Spring 2027): a mobile-friendly web app and Power BI dashboard for finding free places to sit or eat in Manhattan's privately owned public spaces. Planning complete; development starts January 2027.
+- **Group Ride Tracking App** (team course project, in development): a Flutter and Firebase app that keeps a group ride together. I built the core of the server-side ride engine, which checks every rider's location once per second, marks disconnected riders, handles pause and resume, and ends idle rides. I also built planned rides with RSVP and in-app account deletion. The repository is private.
 
 ## 🛠️ Tech stack
 
