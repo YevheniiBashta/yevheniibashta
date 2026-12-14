@@ -5,7 +5,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0175C2&center=true&vCenter=true&width=600&lines=CS+Senior+%40+CUNY+Brooklyn+College;Into+Data+Analytics+%26+SQL" alt="typing intro" />
 
 <a href="mailto:yevheniibashta@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=YevheniiBashta&color=0175C2&style=flat" alt="profile views" />
 
 </div>
 
@@ -41,7 +40,6 @@ Hi, I'm **Yevhenii**. I'm a Computer Science senior at **CUNY Brooklyn College**
 **Mobile & backend**
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
-![Google Maps](https://img.shields.io/badge/Google%20Maps-4285F4?logo=googlemaps&logoColor=white)
 
 **Data**
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
@@ -50,12 +48,10 @@ Hi, I'm **Yevhenii**. I'm a Computer Science senior at **CUNY Brooklyn College**
 **Tools**
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?logo=androidstudio&logoColor=white)
 
 ## 📫 Get in touch
 
-Best way to reach me: yevheniibashta@gmail.com. I'm always happy to talk about mobile dev or data analytics!
+Best way to reach me: yevheniibashta@gmail.com. I'm always happy to talk about data analytics, SQL or mobile apps!
 
 <div align="center">
 
