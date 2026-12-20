@@ -12,14 +12,14 @@
 
 Hi, I'm **Yevhenii**. I'm a Computer Science senior at **CUNY Brooklyn College** in Brooklyn, NY. I'm interested in **data analytics and SQL**.
 
-- 🌱 **Learning:** PostgreSQL, Supabase and Power BI for my independent project
-- 🎯 **Next goal:** building [Manhattan Public Space Finder](https://github.com/YevheniiBashta/manhattan-public-space-finder), a data analytics project on NYC's privately owned public spaces
-- 💼 **Open to:** internships and entry-level roles in data analytics
-- 🤝 **Happy to collaborate on:** mobile apps and data projects
-- 🗣️ **Languages:** English, Ukrainian, Russian
+-  **Learning:** PostgreSQL, Supabase and Power BI for my independent project
+-  **Next goal:** building [Manhattan Public Space Finder](https://github.com/YevheniiBashta/manhattan-public-space-finder), a data analytics project on NYC's privately owned public spaces
+-  **Open to:** internships and entry-level roles in data analytics
+-  **Happy to collaborate on:** mobile apps and data projects
+-  **Languages:** English, Ukrainian, Russian
 
 <details>
-<summary><b>🎓 Education & certifications</b></summary>
+<summary><b> Education & certifications</b></summary>
 
 - **B.S. Computer Science**, CUNY Brooklyn College, expected May 2027
 - Relevant coursework: Databases, Data Structures, Software Engineering
