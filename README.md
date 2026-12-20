@@ -12,10 +12,10 @@
 
 Hi, I'm **Yevhenii**. I'm a Computer Science senior at **CUNY Brooklyn College** in Brooklyn, NY. I'm interested in **data analytics and SQL**.
 
--  **Learning:** PostgreSQL, Supabase and Power BI for my independent project
+-  **Learning:** PostgreSQL and Supabase for my upcoming Spring 2027 capstone
 -  **Next goal:** building [Manhattan Public Space Finder](https://github.com/YevheniiBashta/manhattan-public-space-finder), a data analytics project on NYC's privately owned public spaces
 -  **Open to:** internships and entry-level roles in data analytics
--  **Happy to collaborate on:** mobile apps and data projects
+-  **Happy to collaborate on:** data analytics, SQL, and dashboard projects
 -  **Languages:** English, Ukrainian, Russian
 
 <details>
@@ -28,22 +28,22 @@ Hi, I'm **Yevhenii**. I'm a Computer Science senior at **CUNY Brooklyn College**
 
 ## 📌 Projects
 
+- **[Superstore Sales & Profitability Analytics](https://github.com/YevheniiBashta/superstore-analytics)**: normalized 9,994 order rows into a 5-table 3NF MySQL database with 5 analytical SQL views and an interactive 1-page Power BI dashboard. Benchmarked composite and covering indexes with `EXPLAIN ANALYZE`, reducing date-range sales query runtime by 48%.
 - **[Manhattan Public Space Finder](https://github.com/YevheniiBashta/manhattan-public-space-finder)** (independent project, Spring 2027): a mobile-friendly web app and Power BI dashboard for finding free places to sit or eat in Manhattan's privately owned public spaces. Planning complete; development starts January 2027.
-- **Group Ride Tracking App** (team course project, in development): a Flutter and Firebase app that keeps a group ride together. I built the core of the server-side ride engine, which checks every rider's location once per second, marks disconnected riders, handles pause and resume, and ends idle rides. I also built planned rides with RSVP and in-app account deletion. The repository is private.
+- **Group Ride Tracking App** (team course project, in development): a real-time group ride app backed by Firebase that keeps a group ride together. I built the core of the server-side ride engine, which checks every rider's location once per second, marks disconnected riders, handles pause and resume, and ends idle rides. I also built planned rides with RSVP and in-app account deletion. The repository is private.
 
 ## 🛠️ Tech stack
 
 **Languages**
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 
-**Mobile & backend**
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+**Backend**
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 
 **Data**
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
 
 **Tools**
@@ -52,7 +52,7 @@ Hi, I'm **Yevhenii**. I'm a Computer Science senior at **CUNY Brooklyn College**
 
 ## 📫 Get in touch
 
-Best way to reach me: yevheniibashta@gmail.com. I'm always happy to talk about data analytics, SQL or mobile apps!
+Best way to reach me: yevheniibashta@gmail.com. I'm always happy to talk about data analytics, SQL, or Power BI!
 
 <div align="center">
 
